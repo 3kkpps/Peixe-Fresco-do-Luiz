@@ -5,7 +5,7 @@ export interface Product {
   price: number;
   weight: string;
   image: string;
-  category: 'Fresco' | 'Empanado';
+  category: 'Tilápia' | 'Empanados' | 'Pacu' | 'Especiais';
 }
 
 export interface CartItem extends Product {
